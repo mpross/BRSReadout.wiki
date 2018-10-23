@@ -1,7 +1,8 @@
 # BRSReadout
 
 Readout software for Beam Rotation Sensors developed by the Eöt-Wash group for the LIGO seismic isolation systems.
-
+![](https://github.com/mpross/BRSReadout/blob/master/BRSReadoutScreen.png)
+![](https://github.com/mpross/BRSReadout/blob/master/BRSReadoutScreenGraph.png)
 ## Getting Started
 
 The program should be able to run from the executable in the /bin/debug but if not one can recompile the code using Visual Studio. All packages should already be in the repo.
